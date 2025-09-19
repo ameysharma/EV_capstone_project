@@ -1,0 +1,36 @@
+Country,Year,Policy_Incentives,EV_Penetration(%)
+India,2019,"FAME II launched with Rs 10,000 cr budget; subsidies up to Rs 15000/kWh for 2W",0.7
+India,2020,State subsidies; tax rationalization; charging infrastructure expansion,1.4
+India,2021,Expanded state incentives; promotion of EV charging network,3.0
+India,2022,Additional incentives for commercial EVs and electric buses,5.1
+India,2023,Focus on local manufacturing; FAME II continuation; Subsidy reduced by 50%,6.8
+India,2024,Expanded charging infrastructure subsidies; scrappage incentives ; PM-E Drive Introduced and subsidy reduced by another 50%,7.8
+India,2025,PLI scheme for battery manufacturing; increased state-level subsidies,8.5
+China,2019,Gradual reduction of purchase subsidies; introduction of dual credit scheme,3.5
+China,2020,Extended subsidies; increased infrastructure investment,5.8
+China,2021,Phase down of subsidies; larger focus on manufacturing support,8.2
+China,2022,Subsidy cancellation planning; strong NEV credits,11.0
+China,2023,No direct subsidies; market-driven growth; infrastructure boost,15.5
+China,2024,Focus on high-efficiency EVs and charging facilities,22.3
+China,2025,Sustained infrastructure investments; innovation incentives,30.0
+US,2019,Federal tax credits; state-level rebates in CA and others,2.0
+US,2020,Expanded utility incentives; charging infrastructure grants,2.5
+US,2021,Additional federal incentives; state programs,3.8
+US,2022,Push for ZEV programs and utility engagement,5.0
+US,2023,Increased federal support; private sector investments,6.5
+US,2024,State-level infrastructure expansion; consumer awareness,8.0
+US,2025,Anticipated EV penetration growth; continued incentives,9.0
+Europe,2019,National subsidies; EU emission regulations,3.0
+Europe,2020,Increased grants; corporate fleet incentives,5.5
+Europe,2021,Enhanced tax exemptions; low emission zones,7.2
+Europe,2022,Continued subsidies and urban infrastructure,9.0
+Europe,2023,Expansion of charging points; stricter ICE bans,12.3
+Europe,2024,Renewed incentives; fleet electrification,15.6
+Europe,2025,Higher emission standards; infrastructure support,18.5
+UK,2019,Ecobonus subsidies; infrastructure grants,2.8
+UK,2020,Expansion of Ecobonus; tax incentives,4.0
+UK,2021,Increased grants; low emission zones,6.0
+UK,2022,Updated subsidies; fleet incentives,8.0
+UK,2023,Expanded charging infrastructure,11.0
+UK,2024,Further increased subsidies; clean transportation plans,13.5
+UK,2025,Focus on zero emission sales; policy enforcement,15.6
